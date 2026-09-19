@@ -1,16 +1,28 @@
-## Hi there 👋
+## Pan — Systems Engineer
 
-<!--
-**pan-ic/pan-ic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Rust · Linux networking · System & kernel layer**
 
-Here are some ideas to get you started:
+Current main project: [Clonebox](link): OCI container runtime in Rust  
+Next: eBPF observability tool
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I'm interested in the DevOps world: containerization, orchestration, tooling, deployment, CI/CD, observability.  
+I also spend a lot of time understanding systems and networking.
+
+Rustacean. Also Go and C when needed.
+
+I love music, so anything where software meets audio speaks to me (DAW, DSP, samplers, grooveboxes).
+
+---
+
+**On tooling:** I use AI as a learning accelerator: architecture discussion, finding resources, code review, working through problems I'm stuck on. Every claim gets verified against primary sources: code, documentation, RFCs, books. Every meaningful line in these projects is written and owned by me.
+
+Honestly, a few technical books and an AI subscription have replaced what would have cost thousands in bootcamps, tutors, and courses. Not because it makes the work easier but because it makes serious self-directed learning possible.
+
+---
+
+Based in France · Open to relocation  
+Targeting DevOps, SRE, systems/network/infrastructure roles
+
+**Contact → dev@paan.fr**
