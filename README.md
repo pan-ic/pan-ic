@@ -2,7 +2,7 @@
 
 **Rust · Linux networking · System & kernel layer**
 
-Current main project: [Clonebox](link): OCI container runtime in Rust  
+Current main project: [Clonebox](https://github.com/pan-ic/clonebox): OCI container runtime in Rust  
 Next: eBPF observability tool
 
 ---
@@ -16,7 +16,7 @@ I love music, so anything where software meets audio speaks to me (DAW, DSP, sam
 
 ---
 
-**On tooling:** I use AI as a learning accelerator: architecture discussion, finding resources, code review, working through problems I'm stuck on. Every claim gets verified against primary sources: code, documentation, RFCs, books. Every meaningful line in these projects is written and owned by me.
+**On tooling:** I (sometimes) use AI as a learning accelerator: architecture discussion, finding resources, code review, working through problems I'm stuck on. Every claim gets verified against primary sources: code, documentation, RFCs, books. Every meaningful line in these projects is written and owned by me.
 
 Honestly, a few technical books and an AI subscription have replaced what would have cost thousands in bootcamps, tutors, and courses. Not because it makes the work easier but because it makes serious self-directed learning possible.
 
